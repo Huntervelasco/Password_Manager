@@ -20,5 +20,5 @@ It allows you to store accounts, edit passwords, delete accounts, search by serv
 
 ```bash
 git clone https://github.com/Huntervelasco/Password_Manager.git
-cd Password_Manager.git
+cd Password_Manager
 python3 password_manager.py
